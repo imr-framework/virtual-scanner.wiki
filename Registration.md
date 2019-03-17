@@ -5,7 +5,7 @@ utest_coms_ui.py:
 * This requires the server to be running before testing.
 
 **Code structure:**
-* directory:Virtual-Scanner/src/coms/coms_ui
+* directory:https://github.com/imr-framework/Virtual-Scanner/tree/ISMRM2019/src/coms/coms_ui
 * calling script: NONE (uses the web URL)
 * implementation scripts: registration.html, coms_server_flask.py, form2Json.js
  
