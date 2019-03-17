@@ -13,4 +13,4 @@ Each component of the Virtual-Scanner project has its own page in the sidebar wi
 ***
 ## Contributing
 
-Please read our [guidelines](http://google.com) for contributing to Virtual-Scanner.
+Please read our [guidelines](https://github.com/imr-framework/Virtual-Scanner/blob/ISMRM2019/CONTRIBUTING.md) for contributing to Virtual-Scanner.
