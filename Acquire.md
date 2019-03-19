@@ -1,3 +1,4 @@
+# Acquire Page: Bloch simulation 
 ## General
   The current simulation method is based on [this paper](https://www.ncbi.nlm.nih.gov/pubmed/28550818).
 A numerical phantom consists of 3 volume arrays: T1 map, T2 map, and PD map. Off-resonance will be added later, resulting in a 3 x [A x B x C x q] data structure where q is the number of isochromats @ each location and A, B, C are the # points in each spatial dimension.   
