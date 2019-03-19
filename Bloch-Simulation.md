@@ -8,6 +8,7 @@ For each spin group (an isochromat with definite location and T1, T2, PD), the s
 
 ## Version notes (03/19/2019):
 link: https://github.com/imr-framework/Virtual-Scanner/tree/ISMRM2019/src/server/simulation/bloch
+
 **To run**
 * utest_bloch.py
  You will see a 5 x 5 simulated image of an artificially constructed spherical phantom. Try changing the phantom and acquire parameters to see the change in contrast. Parallel processing using the Python multiprocessing module is planned.
