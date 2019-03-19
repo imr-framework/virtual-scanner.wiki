@@ -1,4 +1,4 @@
-Back-end code for Bloch equation-based MRI pulse sequence simulation is in development.
+#Back-end code for Bloch equation-based MRI pulse sequence simulation is in development.
 ----------------------
 General
 The current simulation method is based on [this paper](https://www.ncbi.nlm.nih.gov/pubmed/28550818).
