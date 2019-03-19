@@ -6,7 +6,8 @@ A pulse sequence consists of a list of events. Four types of events are possible
 For each spin group (an isochromat with definite location and T1, T2, PD), the simulator goes through the event list and applies the entire pulse sequence to its magnetization and stores the readout data. This data is summed across all spin groups at the end and then reconstructed into an image.
 
 ## Version notes (03/19/2019):
-Run utest_bloch.py to see a 5 x 5 simulated image of an artificially constructed spherical phantom. Try changing the phantom and acquire parameters and see for yourself!
-Parallel processing using the Python multiprocessing module is planned.
+**To run**
+* utest_bloch.py
+ You will see a 5 x 5 simulated image of an artificially constructed spherical phantom. Try changing the phantom and acquire parameters to see the change in contrast. Parallel processing using the Python multiprocessing module is planned.
 
 
