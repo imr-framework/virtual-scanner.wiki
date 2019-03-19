@@ -7,6 +7,7 @@ A numerical phantom consists of 3 volume arrays: T1 map, T2 map, and PD map. Off
 For each spin group (an isochromat with definite location and T1, T2, PD), the simulator goes through the event list and applies the entire pulse sequence to its magnetization and stores the readout data. This data is summed across all spin groups at the end and then reconstructed into an image.
 
 ## Version notes (03/19/2019):
+link: https://github.com/imr-framework/Virtual-Scanner/tree/ISMRM2019/src/server/simulation/bloch
 **To run**
 * utest_bloch.py
  You will see a 5 x 5 simulated image of an artificially constructed spherical phantom. Try changing the phantom and acquire parameters to see the change in contrast. Parallel processing using the Python multiprocessing module is planned.
