@@ -3,7 +3,7 @@
 **utest_quant_analysis_T1_T2.py**:
 * Pull the whole folder including dicom image data.
 * Open **utest_quant_analysis_T1_T2.py**, change **dicom_file_path** to local dicom image data folder. Please do not change image file names. 
-* TI, TR and TE values are pre-set and correspond to the dicom images. 
+* TI, TR and TE values are pre-set and are the same parameters used for experiments from which dicom images were generated. 
 * This script reads in dicom image local file path, TI and TR values for T1 mappings, TE and TR values for T2 mappings, and output T1 map or T2 map. 
 
 **Code structure:**
