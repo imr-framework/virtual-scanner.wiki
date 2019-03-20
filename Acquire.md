@@ -11,6 +11,9 @@ link: https://github.com/imr-framework/Virtual-Scanner/tree/ISMRM2019/src/server
 
 **To run**
 * utest_bloch.py
- You will see a 5 x 5 simulated image of an artificially constructed spherical phantom. Try changing the phantom and acquire parameters to see the change in contrast. Parallel processing using the Python multiprocessing module is planned.
+ You will see a 5 x 5 simulated image of an artificially constructed spherical phantom. Try changing the phantom and acquire parameters to see the change in contrast. 
+* utest_bloch_parallel.py: 
+ This utest does the same thing as utest_bloch.py, but uses Python's multiprocessing module (specifically, pool.starmap_async()) to accelerate the simulation.
+
 
 
