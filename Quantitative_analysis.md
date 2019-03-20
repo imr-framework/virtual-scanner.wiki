@@ -12,5 +12,5 @@ utest_quant_analysis_T1_T2.py:
 * 03/19/2019: Bugs fixed for intensity changes of dicom images
 
 **Contact:**
-Name: Enlin Qian
+ Name: Enlin Qian
    * Email: eq2144@columbia.edu
