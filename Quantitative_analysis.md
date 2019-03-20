@@ -2,7 +2,7 @@
 
 utest_quant_analysis_T1_T2.py:
 * Pull the whole folder including dicom image data
-* This script reads in dicom image file path, TI and TR values for T1 mappings, TE and TR values for T2 mappings.
+* This script reads in dicom image local file path, TI and TR values for T1 mappings, TE and TR values for T2 mappings.
 
 **Code structure:**
 * Directory: https://github.com/imr-framework/Virtual-Scanner/tree/ISMRM2019/src/server/quant_analysis
