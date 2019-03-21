@@ -15,5 +15,7 @@ link: https://github.com/imr-framework/Virtual-Scanner/tree/ISMRM2019/src/server
 * utest_bloch_parallel.py: 
  This utest does the same thing as utest_bloch.py, but uses Python's multiprocessing module (specifically, pool.starmap_async()) to accelerate the simulation.
 
+With n=9, you should get the following output:
+![](https://raw.githubusercontent.com/imr-framework/Virtual-Scanner/ISMRM2019/src/server/simulation/bloch/im9.png)
 
 
