@@ -14,6 +14,7 @@
  
 **Push History:**
 * 03/19/2019: Bugs fixed for intensity changes of dicom images
+* 03/25/2019: Now input is dicom images that are normalized respect to the maximum of the whole series of images.
 
 **Contact:**
 1. Name: Enlin Qian
