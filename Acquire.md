@@ -16,14 +16,16 @@ link: https://github.com/imr-framework/Virtual-Scanner/tree/ISMRM2019/src/server
  This utest does the same thing as utest_bloch.py, but uses Python's multiprocessing module (specifically, pool.starmap_async()) to accelerate the simulation.
 
 With n=9, you should get the following output:
-![](https://raw.githubusercontent.com/imr-framework/Virtual-Scanner/ISMRM2019/src/server/simulation/bloch/im9.png)
+![](Virtual-Scanner/src/server/simulation/bloch/output_images/im9.png)
 
 For direct pulseq-based simulation:
 You only need 4 files plus the seq file: spingroup_ps.py, blochsim_pulseq.py, phantom.py, and utest_bloch_pulseq.py
 Other than standard libraries, no other scripts are used (e.g. bloch.py, bloch_sequence.py, or blochsim.py). 
 Make sure you have the seq file listed in utest_bloch_pulseq.py (line 40). 
 * utest_bloch_pulseq.py 
-Default settings: 15 x 15 IRSE simulation using a planar phantom. 
+Default settings: 15 x 15 IRSE simulation using a planar phantom. You should get the following output:
+![](Virtual-Scanner/src/server/simulation/bloch/output_images/irse_sim_15.PNG)
+
 You can find pre-generated seq files within [this folder](https://github.com/imr-framework/Virtual-Scanner/tree/ISMRM2019/src/server/simulation/bloch/seq_files).
 To generate more seq files, run one of the two scripts below:
 * pulseq_gre_try.py
