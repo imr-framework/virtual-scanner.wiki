@@ -6,7 +6,7 @@ A numerical phantom consists of 3 volume arrays: T1 map, T2 map, and PD map. Off
   A pulse sequence consists of a list of events. Four types of events are possible: RF (with optional gradient), fpwg ("free precession with gradient"), readout (ADC with gradient, applied in discrete steps), and delay (equivalent to fpwg without gradient). It also has lists of RF pulses (offset-able), gradients (typically trapezoidal, and scalable), ADCs, and delay intervals which the simulator accesses.
 For each spin group (an isochromat with definite location and T1, T2, PD), the simulator goes through the event list and applies the entire pulse sequence to its magnetization and stores the readout data. This data is summed across all spin groups at the end and then reconstructed into an image.
 
-## Version notes (up to 03/24/2019):
+## Version notes (up to 03/29/2019):
 link: https://github.com/imr-framework/Virtual-Scanner/tree/ISMRM2019/src/server/simulation/bloch
 
 **To run**
@@ -18,11 +18,14 @@ link: https://github.com/imr-framework/Virtual-Scanner/tree/ISMRM2019/src/server
 With n=9, you should get the following output:
 ![](https://raw.githubusercontent.com/imr-framework/Virtual-Scanner/ISMRM2019/src/server/simulation/bloch/im9.png)
 
-For pulseq-based simulation:
-* pulseq_gre_try.py -> generates gre_python_forsim.seq (n=9)
-* pulseqblochsim.py 
-Run these two scripts for a simulation using a pulseq gre demo sequence (using multiprocessing). 
-Note: it is extremely slow right now (>5 min for 9x9 simulation); direct simulation from pulseq file (without conversion to bloch objects) is in the works
-
-
-
+For direct pulseq-based simulation:
+You only need 4 files plus the seq file: spingroup_ps.py, blochsim_pulseq.py, phantom.py, and utest_bloch_pulseq.py
+Other than standard libraries, no other scripts are used (e.g. bloch.py, bloch_sequence.py, or blochsim.py). 
+Make sure you have the seq file listed in utest_bloch_pulseq.py (line 40). 
+* utest_bloch_pulseq.py 
+Default settings: 15 x 15 IRSE simulation using a planar phantom. 
+You can find pre-generated seq files within [this folder](https://github.com/imr-framework/Virtual-Scanner/tree/ISMRM2019/src/server/simulation/bloch/seq_files).
+To generate more seq files, run one of the two scripts below:
+* pulseq_gre_try.py
+* pulseq_irse_modified.py
+If you find any errors with other custom seq files, please contact Gehua Tong (gt2407@columbia.edu)
