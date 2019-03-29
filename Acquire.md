@@ -24,7 +24,7 @@ Other than standard libraries, no other scripts are used (e.g. bloch.py, bloch_s
 Make sure you have the seq file listed in utest_bloch_pulseq.py (line 40). 
 * utest_bloch_pulseq.py 
 Default settings: 15 x 15 IRSE simulation using a planar phantom. You should get the following output:
-![](Virtual-Scanner/src/server/simulation/bloch/output_images/irse_sim_15.PNG)
+![](https://github.com/imr-framework/Virtual-Scanner/blob/ISMRM2019/src/server/simulation/bloch/output_images/irse_sim_15.PNG?raw=true)
 
 You can find pre-generated seq files within [this folder](https://github.com/imr-framework/Virtual-Scanner/tree/ISMRM2019/src/server/simulation/bloch/seq_files).
 To generate more seq files, run one of the two scripts below:
