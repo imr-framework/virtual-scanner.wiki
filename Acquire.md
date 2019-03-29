@@ -19,7 +19,8 @@ With n=9, you should get the following output:
 ![](https://github.com/imr-framework/Virtual-Scanner/blob/ISMRM2019/src/server/simulation/bloch/output_images/im9.png?raw=true)
 
 For direct pulseq-based simulation:
-You only need 4 files plus the seq file: spingroup_ps.py, blochsim_pulseq.py, phantom.py, and utest_bloch_pulseq.py
+You only need 4 files plus the seq file: spingroup_ps.py, blochsim_pulseq.py, phantom.py, and utest_bloch_pulseq.py.
+
 Other than standard libraries, no other scripts are used (e.g. bloch.py, bloch_sequence.py, or blochsim.py). 
 Make sure you have the seq file listed in utest_bloch_pulseq.py (line 40). 
 * utest_bloch_pulseq.py 
