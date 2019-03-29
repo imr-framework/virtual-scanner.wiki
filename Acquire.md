@@ -16,7 +16,7 @@ link: https://github.com/imr-framework/Virtual-Scanner/tree/ISMRM2019/src/server
  This utest does the same thing as utest_bloch.py, but uses Python's multiprocessing module (specifically, pool.starmap_async()) to accelerate the simulation.
 
 With n=9, you should get the following output:
-![](Virtual-Scanner/src/server/simulation/bloch/output_images/im9.png)
+![](https://github.com/imr-framework/Virtual-Scanner/blob/ISMRM2019/src/server/simulation/bloch/output_images/im9.pngg)
 
 For direct pulseq-based simulation:
 You only need 4 files plus the seq file: spingroup_ps.py, blochsim_pulseq.py, phantom.py, and utest_bloch_pulseq.py
