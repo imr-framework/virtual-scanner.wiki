@@ -31,4 +31,5 @@ You can find pre-generated seq files within [this folder](https://github.com/imr
 To generate more seq files, run one of the two scripts below:
 * pulseq_gre_try.py
 * pulseq_irse_modified.py
+
 If you find any errors with other custom seq files, please contact Gehua Tong (gt2407@columbia.edu)
