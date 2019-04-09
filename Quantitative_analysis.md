@@ -43,6 +43,7 @@
 **Push History:**
 * 04/02/2019 Version 0.0 
 * 04/08/2019 Implement the two step ROI analysis algorithm for one map
+* 04/09/2019 Fix some bugs and improve speed
 
 **Contact:**
 1. Name: Enlin Qian
