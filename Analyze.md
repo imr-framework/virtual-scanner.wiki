@@ -2,9 +2,9 @@
 
 **To run (utest):**
 
-**utest_ROI_analysis_T1_T2.py**:
+**utest_T1_T2_mapping.py**:
 * Pull the whole folder including dicom image data.
-* Run utest_ROI_analysis_T1_T2.py, all data are pre set.
+* Run utest_T1_T2_mapping.py, all data are pre set.
 * Please refer to https://ws680.nist.gov/publication/get_pdf.cfm?pub_id=919826 for standard T1 and T2 values
 
 **Code structure:**
