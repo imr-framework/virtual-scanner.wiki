@@ -1,4 +1,4 @@
-### RF Transmission (Tx) Chain
+# RF Transmission (Tx) Chain
 
 Currently, the Tx component of the Virtual Scanner has SAR computation for pulse sequences feature implemented.
 
@@ -38,7 +38,7 @@ If you choose not to download the entire repo and run the source code, you can u
 
 See API documentation (link) for a detailed description of individual functions.
 
-# To run
+### To run
 
 utest_SAR_calc.py Defaults: rad2D.seq, Expected output: Figure with SAR plots and a table of peak Global head and whole body SAR values
 
