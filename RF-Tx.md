@@ -1,5 +1,6 @@
-#### RF Transmission (Tx) Chain
+### RF Transmission (Tx) Chain
 
+Currently, the Tx component of the Virtual Scanner has SAR computation for pulse sequences feature implemented.
 
 ### Specific Absorption Rate (SAR)
 
