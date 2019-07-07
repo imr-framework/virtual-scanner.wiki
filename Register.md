@@ -1,3 +1,10 @@
+
+## Run in GUI
+(screenshots will be added here)
+
+## Run with Python scripts
+See API documentation (link) for a detailed description of individual functions.
+
 **To run (utest):**
 
 utest_register.py: 
