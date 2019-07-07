@@ -1,4 +1,4 @@
-#RF Transmission (Tx) Chain
+#### RF Transmission (Tx) Chain
 
 
 ### Specific Absorption Rate (SAR)
