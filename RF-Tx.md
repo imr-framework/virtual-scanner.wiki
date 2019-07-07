@@ -26,12 +26,7 @@ sar4seq demos can be found [here](). In particular, these contain example evalua
 #### sar4seq - as an Online Service - COMING SOON! 
 If you choose not to download the entire repo and run the source code, you can upload your **.seq** file to obtain the SAR values by filling out this [form](https://goo.gl/forms/1FpGeH7S9SJbaBP53).
 
-### References
-[1] [Layton, Kelvin J., et al. "Pulseq: A rapid and hardware‐independent pulse sequence prototyping framework." Magnetic resonance in medicine 77.4 (2017): 1544-1552.](https://onlinelibrary.wiley.com/doi/abs/10.1002/mrm.26235)
 
-[2] [Ravi, Keerthi Sravan, et al. "Pulseq-Graphical Programming Interface: Open source visual environment for prototyping pulse sequences and integrated magnetic resonance imaging algorithm development." Magnetic resonance imaging 52 (2018): 9-15.](https://www.sciencedirect.com/science/article/pii/S0730725X1830033X)
-
-[3] [Graesslin, Ingmar, Hanno Homann, Sven Biederer, Peter Börnert, Kay Nehrke, Peter Vernickel, Giel Mens, Paul Harvey, and Ulrich Katscher. "A specific absorption rate prediction concept for parallel transmission MR." Magnetic resonance in medicine 68, no. 5 (2012): 1664-1674.](https://onlinelibrary.wiley.com/doi/full/10.1002/mrm.24138)
 
 
 
@@ -39,3 +34,11 @@ If you choose not to download the entire repo and run the source code, you can u
 ## Run in GUI
 
 ## Run with script
+
+
+### References
+[1] [Layton, Kelvin J., et al. "Pulseq: A rapid and hardware‐independent pulse sequence prototyping framework." Magnetic resonance in medicine 77.4 (2017): 1544-1552.](https://onlinelibrary.wiley.com/doi/abs/10.1002/mrm.26235)
+
+[2] [Ravi, Keerthi Sravan, et al. "Pulseq-Graphical Programming Interface: Open source visual environment for prototyping pulse sequences and integrated magnetic resonance imaging algorithm development." Magnetic resonance imaging 52 (2018): 9-15.](https://www.sciencedirect.com/science/article/pii/S0730725X1830033X)
+
+[3] [Graesslin, Ingmar, Hanno Homann, Sven Biederer, Peter Börnert, Kay Nehrke, Peter Vernickel, Giel Mens, Paul Harvey, and Ulrich Katscher. "A specific absorption rate prediction concept for parallel transmission MR." Magnetic resonance in medicine 68, no. 5 (2012): 1664-1674.](https://onlinelibrary.wiley.com/doi/full/10.1002/mrm.24138)
