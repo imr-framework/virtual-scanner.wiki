@@ -36,6 +36,12 @@ If you choose not to download the entire repo and run the source code, you can u
 
 ## Run with script
 
+See API documentation (link) for a detailed description of individual functions.
+
+# To run
+
+utest_SAR_calc.py Defaults: rad2D.seq, Expected output: Figure with SAR plots and a table of peak Global head and whole body SAR values
+
 
 ### References
 [1] [Layton, Kelvin J., et al. "Pulseq: A rapid and hardware‐independent pulse sequence prototyping framework." Magnetic resonance in medicine 77.4 (2017): 1544-1552.](https://onlinelibrary.wiley.com/doi/abs/10.1002/mrm.26235)
