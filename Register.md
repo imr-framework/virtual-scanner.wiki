@@ -1,6 +1,6 @@
 
 ## Run in GUI
-(screenshots will be added here)
+To run the registration page using the UI, please follow the instructions at https://bit.ly/2G1xp9l
 
 ## Run with Python scripts
 See API documentation (link) for a detailed description of individual functions.
