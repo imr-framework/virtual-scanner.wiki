@@ -1,4 +1,5 @@
-### **T1/T2 mapping**
+# Analyze Page
+## **T1/T2 mapping**
 **To run (utest):**
 
 **utest_T1_T2_mapping.py**:
