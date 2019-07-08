@@ -1,5 +1,8 @@
 ### **T1/T2 mapping**
 
+## Run in GUI
+To run the registration page using the UI, please follow the instructions at https://bit.ly/2JicXTz
+
 **To run (utest):**
 
 **utest_T1_T2_mapping.py**:
