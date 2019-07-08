@@ -14,16 +14,6 @@ To run the registration page using the UI, please follow the instructions at htt
 * Directory: https://github.com/imr-framework/virtual-scanner/tree/ISMRM2019/virtualscanner/server/ana
 * Calling script: NONE 
 * Implementation scripts: T1_mapping.py T2_mapping.py
- 
-**Push History:**
-* 03/19/2019: Bugs fixed for intensity changes of dicom images.
-* 03/25/2019: Now input is dicom images that are normalized respect to the maximum of the whole series of images.
-* 07/03/2019: Bugs fixed and speed improvements.
-
-**Contact:**
-1. Name: Enlin Qian
-   * Email: eq2144@columbia.edu
-
 
 
 ### **ROI analysis**
@@ -42,12 +32,3 @@ To run the registration page using the UI, please follow the instructions at htt
 * Calling script: NONE 
 * Implementation scripts: ROI_analysis.py
  
-**Push History:**
-* 04/02/2019 Version 0.0 
-* 04/08/2019 Implement the two step ROI analysis algorithm for one map
-* 04/09/2019 Fix some bugs and improve speed
-* 07/03/2019 Fix bugs and add documentations 
-
-**Contact:**
-1. Name: Enlin Qian
-   * Email: eq2144@columbia.edu
