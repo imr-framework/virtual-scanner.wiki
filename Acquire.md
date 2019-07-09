@@ -1,4 +1,3 @@
-# Acquire Page
 Numerical simulation of MR signals using the Bloch equation
 ## Methods
   The current simulation method is based on [this paper](https://www.ncbi.nlm.nih.gov/pubmed/28550818).
@@ -15,7 +14,7 @@ Four types of events are possible:
 This k-space data is summed across all spin groups at the end and then reconstructed into an image.
 
 ## Run in GUI
-To run the registration page using the UI, please follow the instructions at https://bit.ly/2xB7qB4
+To run the acquire page using the UI, please follow the instructions at https://bit.ly/2xB7qB4
 
 ## Run with Python scripts
 See API documentation (link) for detailed description of individual functions.
@@ -30,6 +29,3 @@ See API documentation (link) for detailed description of individual functions.
   Expected output:
 
 Run functions from pulseq_library.py to generate custom 2D Cartesian GRE, SE, IRSE, and EPI sequences.
-
-## Feedback
-Please post issues in the Virtual Scanner repository for any bugs you encounter.
