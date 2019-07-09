@@ -1,7 +1,7 @@
 The register tab allows one to select a numerical phantom for simulation with a process similar to patient registration on a clinical console. 
 
 ## Run in GUI
-To run the registration page using the UI, please follow the instructions at https://bit.ly/2G1xp9l
+To run the register page using the UI, please follow the instructions at https://bit.ly/2G1xp9l
 
 ## Run with Python scripts
 See API documentation (link) for a detailed description of individual functions.
