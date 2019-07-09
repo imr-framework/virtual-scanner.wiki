@@ -1,6 +1,4 @@
-# Virtual-Scanner
-
-Virtual-Scanner is a hybrid end-to-end MR simulator/console that runs in your browser! What this means is that Virtual-Scanner will let you design and simulate MR pulse sequences and protocols, reconstruct raw data and perform image analysis.
+Virtual Scanner is a hybrid end-to-end MR simulator/console that runs in your browser! What this means is that Virtual-Scanner will let you design and simulate MR pulse sequences and protocols, reconstruct raw data and perform image analysis.
 
 Our work originated as a submission to [ISMRM's 2019 Junior Fellow Challenge for Africa](https://www.ismrm.org/2019-junior-fellow-challenge/africa/).
 
