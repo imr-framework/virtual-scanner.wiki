@@ -1,6 +1,10 @@
-# Analyze Page
 T1/T2 mapping of images acquired using IRSE/SE sequences and ROI analysis of ISMRM/NIST phantom. 
-## **T1/T2 mapping**
+
+# Run in GUI
+To run the analyze page using the UI, please follow the instructions at https://bit.ly/2XDFNlw
+
+# Run with scripts
+### **T1/T2 mapping**
 **To run (utest):**
 
 **utest_T1_T2_mapping.py**:
