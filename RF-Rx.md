@@ -6,4 +6,4 @@ More features (e.g. Rx coil hardware parameters, selection of signal line, etc.)
 To run the Rx page using the UI, please follow the instructions at (coming soon).
 
 ## Run with Python scripts
-See details for caller_script_rx.py (link) for running the same simulation.
+See details for `caller_script_rx.py` (link) for running the same simulation.
