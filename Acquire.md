@@ -20,12 +20,14 @@ To run the acquire page using the UI, please follow the instructions at https://
 See API documentation (link) for detailed description of individual functions.
 
 **To run**
-* utest_pulseq_blochsim.py
-  Defaults: 15 x 15 phantom, 
-  Expected output:
-* utest_pulseq_blochsim_epi.py
-  Defaults: 15 x 15 phantom, 
-  Note that the EPI script realigns readout lines before reconstruction. 
-  Expected output:
 
-Run functions from pulseq_library.py to generate custom 2D Cartesian GRE, SE, IRSE, and EPI sequences.
+`utest_pulseq_blochsim.py`
+ * Defaults: 15 x 15 planar phantom - central axial slice from 15 x 15 x 15 cylinder
+ * You should see a simulated image of a large circle containing 4 smaller circles.
+
+`utest_pulseq_blochsim_epi.py`
+ * Defaults: 15 x 15 planar phantom - central axial slice from 15 x 15 x 15 cylinder
+ * Note that the EPI script is different because it realigns readout lines before reconstruction. 
+
+`pulseq_library.py` 
+ * Run functions from here to generate custom 2D Cartesian GRE, SE, IRSE, and EPI sequences and swap them in to simulate with different acquisition parameters. Have fun! 
