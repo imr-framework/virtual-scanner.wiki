@@ -4,11 +4,9 @@ Our work originated as a submission to [ISMRM's 2019 Junior Fellow Challenge for
 
 Join the conversation on Slack - https://bit.ly/2I7ZXzw
 
-***
 ## Sidebar
-Each component of the Virtual-Scanner project has its own page in the sidebar with more information (coming soon).
+Each component of the Virtual Scanner project has its own page in the sidebar with more information.
 
-***
 ## Contributing
 
 Please read our [guidelines](https://github.com/imr-framework/Virtual-Scanner/blob/ISMRM2019/CONTRIBUTING.md) for contributing to Virtual-Scanner.
