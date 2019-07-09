@@ -3,10 +3,7 @@ The RF Reception Chain (Rx) tab currently allows one to learn about the MR signa
 More features (e.g. Rx coil hardware parameters, selection of signal line, etc.) to come! 
 
 ## Run in GUI
-(will add screenshots)
+To run the Rx page using the UI, please follow the instructions at (coming soon).
 
-## Run with script
-See details for caller_script_rx (link) for running the same simulation. 
-
-## Feedback
-(feedback form)
+## Run with Python scripts
+See details for caller_script_rx.py (link) for running the same simulation.
