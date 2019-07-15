@@ -8,7 +8,12 @@ Join the conversation on Slack - https://bit.ly/2I7ZXzw
 
 
 ## Sidebar
-Each component of the Virtual Scanner project has its own page in the sidebar with more information.
+Click on each component of Virtual Scanner on the side bar to the right for more information.
+* Register : choose a numerical phantom
+* Acquire : simulate MR images using sequence with variable parameters
+* Analyze : generate T1, T2 maps from series of images
+* RF Rx : examine effects of demodulation frequency and down-sampling on time-domain MR signals
+* RF Tx : calculate SAR values from pulseq sequence
 
 ## Contributing
 
