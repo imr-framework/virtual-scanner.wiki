@@ -2,7 +2,10 @@ Virtual Scanner is a hybrid end-to-end MR simulator/console that runs in your br
 
 Our work originated as a submission to [ISMRM's 2019 Junior Fellow Challenge for Africa](https://www.ismrm.org/2019-junior-fellow-challenge/africa/).
 
+A quick start guide is included in the repository's [`README.md`](https://github.com/imr-framework/virtual-scanner/blob/ISMRM2019/README.md).
+
 Join the conversation on Slack - https://bit.ly/2I7ZXzw
+
 
 ## Sidebar
 Each component of the Virtual Scanner project has its own page in the sidebar with more information.
