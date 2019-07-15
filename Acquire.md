@@ -14,7 +14,10 @@ Four types of events are possible:
 This k-space data is summed across all spin groups at the end and then reconstructed into an image.
 
 ## Run in GUI
-To run the acquire page using the UI, please follow the instructions at https://bit.ly/2xB7qB4
+To run the acquire page using the UI, please follow the instructions at https://bit.ly/2xB7qB4.
+
+You can also use this form to give feedback.
+
 
 ## Run with Python scripts
 See API documentation (link) for detailed description of individual functions.
