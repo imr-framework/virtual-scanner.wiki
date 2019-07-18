@@ -1,6 +1,6 @@
 The register tab allows one to select a numerical phantom for simulation with a process similar to patient registration on a clinical console. 
 
-API Documentation page: https://imr-framework.github.io/virtual-scanner/docs/source/virtualscanner.server.registration.html
+API documentation page: https://imr-framework.github.io/virtual-scanner/docs/source/virtualscanner.server.registration.html
 
 ## Run in GUI
 To run the register page using the UI, please follow the instructions at https://bit.ly/2G1xp9l.
