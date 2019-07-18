@@ -42,9 +42,9 @@ See API documentation (link) for a detailed description of individual functions.
 
 `utest_SAR_calc.py` 
 
-Defaults: rad2D.seq
+* rad2D.seq is the default sequence used
 
-Expected output: figure with SAR plots and a table of peak Global head and whole body SAR values
+* It should output a figure with SAR plots and a table of peak Global head and whole body SAR values
 
 
 ## References
