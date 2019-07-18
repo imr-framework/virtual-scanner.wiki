@@ -1,6 +1,6 @@
 T1/T2 mapping of images acquired using IRSE/SE sequences and ROI analysis of ISMRM/NIST phantom. 
 
-API documentation link: https://imr-framework.github.io/virtual-scanner/docs/source/virtualscanner.server.ana.html
+API documentation page: https://imr-framework.github.io/virtual-scanner/docs/source/virtualscanner.server.ana.html
 
 ## Run in GUI
 To run the analyze page using the UI, please follow the instructions at https://bit.ly/2XDFNlw.
