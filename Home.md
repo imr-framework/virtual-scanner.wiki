@@ -4,7 +4,11 @@ Our work originated as a submission to [ISMRM's 2019 Junior Fellow Challenge for
 
 A quick start guide is included in the repository's [`README.md`](https://github.com/imr-framework/virtual-scanner/blob/ISMRM2019/README.md).
 
+Please kindly send feedback through this form - https://forms.gle/bnzVArGvqQWe2YKL8
+If there are specific bugs/enhancements, please open them as issues within this repository. 
+
 Join the conversation on Slack - https://bit.ly/2I7ZXzw
+
 
 
 ## Sidebar
