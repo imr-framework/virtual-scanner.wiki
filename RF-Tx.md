@@ -1,6 +1,8 @@
 
 Currently, the RF Tx page of the Virtual Scanner has SAR computation for pulse sequences feature implemented.
 
+API documentation page: https://imr-framework.github.io/virtual-scanner/docs/source/virtualscanner.server.rf.tx.SAR_calc.html
+
 ## Methods
 ### Specific Absorption Rate (SAR)
 
