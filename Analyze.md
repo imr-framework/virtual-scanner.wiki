@@ -3,7 +3,7 @@ T1/T2 mapping of images acquired using IRSE/SE sequences and ROI analysis of ISM
 API documentation page: https://imr-framework.github.io/virtual-scanner/docs/source/virtualscanner.server.ana.html
 
 ## Run in GUI
-To run the analyze page using the UI, please follow the instructions at https://bit.ly/2XDFNlw.
+To run the analyze page using the UI, please follow the instructions [here](https://bit.ly/2XDFNlw).
 
 You can also use this form to give feedback.
 
