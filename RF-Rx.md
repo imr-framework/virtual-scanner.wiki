@@ -5,7 +5,14 @@ API documentation page: https://imr-framework.github.io/virtual-scanner/docs/sou
 More features (e.g. Rx coil hardware parameters, selection of signal line, etc.) to come! 
 
 ## Run in GUI
-To run the Rx page using the UI, please follow the instructions at (coming soon).
+To run the Rx page using the UI, please follow the instructions [here](https://forms.gle/DkA87kZZPmk975KE8).
+
+You can also use this form to give feedback.
+
 
 ## Run with Python scripts
-See details for `caller_script_rx.py` (API Doc link) for running the same simulation.
+**To run**
+
+`caller_script_rx.py`
+* After running the script with the default options in the main part, you should get 2 filenames as output
+* These two images, the signal plot and the reconstructed image, are stored in the virtualscanner/coms/coms_ui/static/RF/Rx/outputs folder. 
