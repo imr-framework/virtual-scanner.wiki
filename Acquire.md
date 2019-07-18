@@ -1,4 +1,8 @@
 Numerical simulation of MR signals using the Bloch equation
+
+API documentation page:
+https://imr-framework.github.io/virtual-scanner/docs/source/virtualscanner.server.simulation.bloch.html
+
 ## Methods
   The current simulation method is based on [this paper](https://www.ncbi.nlm.nih.gov/pubmed/28550818).
 A numerical phantom consists of 3 volume arrays: T1 map, T2 map, and PD map. This results in a 3 x [A x B x C] data structure where there is a single isochromat each location and A, B, C are the number of points in each spatial dimension.   
