@@ -26,7 +26,7 @@ These would contain example evaluations for the [Gradient Recalled Echo](http://
 
 
 
-## sar4seq as an online service: Coming SOON!
+### Sar4seq as an online service: Coming SOON!
 If you choose not to download the entire repo and run the source code, you can upload your **.seq** pulse sequence file designed with Python-based [pypulseq](https://imr-framework.github.io/pages/pypulseq.html) or MATLAB-based [pulseq](http://pulseq.github.io/) to obtain the SAR values by filling out a google form
 
 
