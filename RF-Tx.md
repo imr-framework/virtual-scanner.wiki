@@ -27,12 +27,12 @@ sar4seq demos can be found [here](). In particular, these contain example evalua
 
 
 ## Coming SOON: sar4seq as an online service
-If you choose not to download the entire repo and run the source code, you can upload your **.seq** pulse sequence file designed with Python-based [pypulseq](https://imr-framework.github.io/pages/pypulseq.html) or MATLAB-based [pulseq](http://pulseq.github.io/) to obtain the SAR values by filling out this [form](https://goo.gl/forms/1FpGeH7S9SJbaBP53). Read more [here](#demos).
+If you choose not to download the entire repo and run the source code, you can upload your **.seq** pulse sequence file designed with Python-based [pypulseq](https://imr-framework.github.io/pages/pypulseq.html) or MATLAB-based [pulseq](http://pulseq.github.io/) to obtain the SAR values by filling out a google form
 
 
 
 ## Run in GUI
-To run the Tx page using the UI, please follow the instructions at (link).
+To run the Tx page using the UI, please follow the instructions [here](https://docs.google.com/forms/d/1267utGFl5VPDLE_6lQu153tF4vSTDTi4Kni9uam_QsM/edit).
 
 ## Run with Python scripts
 
