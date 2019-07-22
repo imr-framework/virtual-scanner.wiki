@@ -25,4 +25,4 @@ You can also use this form to give feedback.
 * Open **utest_ROI_analysis_T1_T2.py**.
 * The algorithm is a two step process. It first uses Hough transformation to give a rough estimation of all circle locations which may contain some false positives. Then it picks center of Sphere 1 as the anchor point. Based on a vector map between each center of spheres and Sphere 1, the centers of rest spheres can be calculated. The rotation between maps are calculated by the anchor point.
 * This script reads in dicom image local map path, map type, fov, and map size (for scaling of the directional distance map)
-* Please refer to https://ws680.nist.gov/publication/get_pdf.cfm?pub_id=919826 for standard T1 and T2 values
+* Please refer [here] (https://ws680.nist.gov/publication/get_pdf.cfm?pub_id=919826) for standard T1 and T2 values
