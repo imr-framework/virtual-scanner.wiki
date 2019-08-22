@@ -32,7 +32,7 @@ If you choose not to download the entire repo and run the source code, you can u
 
 
 ## Run in GUI
-To run the Tx page using the UI, please follow the instructions [here](https://docs.google.com/forms/d/1267utGFl5VPDLE_6lQu153tF4vSTDTi4Kni9uam_QsM/edit).
+To run the Tx page using the UI, please follow the instructions [here](https://docs.google.com/forms/d/1267utGFl5VPDLE_6lQu153tF4vSTDTi4Kni9uam_QsM).
 
 ## Run with Python scripts
 
